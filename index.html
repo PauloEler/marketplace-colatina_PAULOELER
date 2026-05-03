@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinuxAI — Sistema Pessoal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="desktop">
+
+    <!-- Top Bar -->
+    <div id="topbar">
+      <div class="topbar-section topbar-left">
+        <button id="app-menu-btn" class="topbar-btn">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+            <circle cx="4" cy="4" r="1.8"/><circle cx="12" cy="4" r="1.8"/><circle cx="20" cy="4" r="1.8"/>
+            <circle cx="4" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="20" cy="12" r="1.8"/>
+            <circle cx="4" cy="20" r="1.8"/><circle cx="12" cy="20" r="1.8"/><circle cx="20" cy="20" r="1.8"/>
+          </svg>
+          Atividades
+        </button>
+      </div>
+      <div class="topbar-section topbar-center">
+        <span id="clock">00:00</span>
+        <span id="date-display"></span>
+      </div>
+      <div class="topbar-section topbar-right">
+        <span id="ai-status" class="status-pill online" title="IA Conectada">
+          <span class="status-dot"></span> IA
+        </span>
+      </div>
+    </div>
+
+    <!-- Desktop Area -->
+    <div id="desktop-area">
+
+      <!-- App Launcher -->
+      <div id="app-launcher" class="hidden">
+        <div class="launcher-backdrop"></div>
+        <div class="launcher-panel">
+          <div id="launcher-search-wrap">
+            <svg class="launcher-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input type="text" id="launcher-input" placeholder="Pesquisar aplicativos..." autocomplete="off">
+          </div>
+          <div id="launcher-grid"></div>
+        </div>
+      </div>
+
+      <!-- Windows -->
+      <div id="windows-container"></div>
+    </div>
+
+    <!-- Dock -->
+    <div id="dock">
+      <div id="dock-inner"></div>
+    </div>
+
+  </div>
+
+  <!-- Notifications -->
+  <div id="notifications"></div>
+
+  <script src="js/window-manager.js"></script>
+  <script src="js/apps.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
